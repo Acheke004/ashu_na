@@ -1,0 +1,238 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+    /* overflow-x: hidden; */
+}
+body{
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(255, 255, 255, 0.42), transparent 22%),
+        radial-gradient(circle at 85% 80%, rgba(255, 221, 235, 0.55), transparent 24%),
+        linear-gradient(135deg, #f7b4c3 0%, #dcb8df 48%, #9fbce8 100%);
+}
+
+.romantic-bg {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.heart,
+.sparkle {
+    position: absolute;
+    display: block;
+    color: rgba(255, 255, 255, 0.72);
+    text-shadow: 0 4px 18px rgba(211, 91, 140, 0.28);
+    animation: floatHeart 8s ease-in-out infinite;
+}
+
+.heart {
+    font-family: Georgia, serif;
+    font-size: 56px;
+}
+
+.sparkle {
+    color: rgba(255, 248, 218, 0.82);
+    font-size: 24px;
+    animation: twinkle 3s ease-in-out infinite;
+}
+
+.heart1 { left: 8%; top: 17%; animation-delay: -1s; }
+.heart2 { right: 10%; top: 24%; font-size: 42px; animation-delay: -4s; }
+.heart3 { left: 15%; bottom: 12%; font-size: 38px; animation-delay: -6s; }
+.heart4 { right: 18%; bottom: 14%; animation-delay: -2.5s; }
+.heart5 { left: 70%; top: 8%; font-size: 32px; animation-delay: -5s; }
+.sparkle1 { left: 27%; top: 14%; }
+.sparkle2 { right: 28%; top: 18%; animation-delay: -1.2s; }
+.sparkle3 { left: 23%; bottom: 22%; animation-delay: -2s; }
+.sparkle4 { right: 8%; bottom: 35%; animation-delay: -1.5s; }
+
+@keyframes floatHeart {
+    0%, 100% { transform: translateY(0) rotate(-8deg); }
+    50% { transform: translateY(-18px) rotate(8deg); }
+}
+
+@keyframes twinkle {
+    0%, 100% { opacity: 0.35; transform: scale(0.8); }
+    50% { opacity: 1; transform: scale(1.18); }
+}
+
+.wrapper{
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 100vw;
+    justify-content: center;
+    align-items: center;
+    background: #ffffff1a;
+    backdrop-filter: blur(3px);
+    border-radius: 15px;
+}
+.wrapper img{
+    height: 180px;
+    width: 180px;
+}
+
+h2{  
+    /* background: linear-gradient(90deg,#00dbde,#fc36ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent; */
+    font-family: cursive;
+    font-size: 32px;
+    word-spacing: 13px;
+    color: white;
+    text-shadow:0px 3px 3px rgba(0, 0, 0, 0.82) ;
+    margin:15px 0 ;
+    text-align:center ;
+}
+
+button{
+ /* position: absolute; */
+ outline: none;
+ width: 140px;
+ height: inherit;
+ margin-top: 50px;
+ padding-top: 14px;
+ padding-bottom: 14px;
+ color: rgba(230, 1, 131, 0.884);
+ background-color: rgb(255, 236, 250);
+ font-size: 1.3em;
+ cursor: pointer;
+ box-shadow: 0 2px 4px grey;
+ border: 2px solid rgb(240, 117, 117);
+ border-radius: 18px;
+ transition: all 500ms ease-out;
+}
+button:hover{
+    color:brown;
+}
+@keyframes flow {
+  0% {
+background-position: 0% 50%;
+}
+100% {
+background-position: 100%;
+}
+}
+@media only screen and (max-width: 600px) {
+  h2{font-size: 30px;}
+  .wrapper img{
+    height: 130px;
+    width: 130px;
+  }
+  button{
+    width: 130px;
+ height: inherit;
+  }
+}
+@media only screen and (max-width: 589px) {
+  h2{font-size: 28px;}
+  .wrapper img{
+    height: 130px;
+    width: 130px;
+  }
+  button{
+    width: 120px;
+ height: inherit;
+  }
+}
+@media only screen and (max-width: 505px) {
+}
+
+@media only screen and (max-width: 466px) {
+  h2{font-size: 25px;}
+  .wrapper img{
+    height: 120px;
+    width: 120px;
+  }
+  button{
+    width: 100px;
+ height: inherit;
+  }
+}
+.yes-btn{
+    margin-right: 90px;
+}
+.yes-btn:hover{
+    transform: scale(1.06);
+}
+@media only screen and (max-width: 402px) {
+  h2{font-size: 23px;}
+  .wrapper img{
+    height: 120px;
+    width: 120px;
+  }
+  button{
+    width: 100px;
+ height: inherit;
+  }
+  .yes-btn{
+    margin-right: 60px;
+}
+}
+@media only screen and (max-width: 366px) {
+  h2{font-size: 23px;
+  word-spacing: 5px;}
+  .wrapper img{
+    height: 120px;
+    width: 120px;
+  }
+  button{
+    width: 110px;
+    height: 50px;
+  }
+  .yes-btn{
+    margin-right: 60px;
+}
+}
+@media only screen and (max-width: 323px) {
+  h2{font-size: 23px;
+  word-spacing: 2px;}
+  .wrapper img{
+    height: 120px;
+    width: 120px;
+  }
+  button{
+    width: 110px;
+    height: 50px;
+  }
+  .yes-btn{
+    margin-right: 40px;
+}
+}
+.no-btn{
+  position: relative;
+  transition: all 200ms  ease;
+  animation-name: button-move;
+  animation-iteration-count:infinite;
+  animation-direction: alternate;
+}
+.no-btn:hover{
+  transform: scale(0) rotate(360deg);
+}
+
+
+.audio-btn{
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  position:relative;
+  height: 3rem;
+  width: 10rem;
+}
+.audio-btn img{
+  height: 40px;
+  width: 40px;
+  cursor: pointer;
+  margin-top: 20px;
+  padding-left: 15px;
+  transition: all 200ms;
+}
+.audio-btn img:hover{
+  scale: 1.1;
+}
